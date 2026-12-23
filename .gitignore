@@ -37,5 +37,4 @@ data/
 reports/
 
 # Generated model evaluation outputs
-*.png
 *.csv
