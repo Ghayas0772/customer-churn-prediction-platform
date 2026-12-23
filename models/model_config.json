@@ -1,0 +1,11 @@
+{
+    "model_name": "Logistic Regression",
+    "best_parameters": {
+        "model__C": 1
+    },
+    "classification_threshold": 0.3,
+    "target": "Churn",
+    "positive_class": 1,
+    "features_count": 19,
+    "selection_status": "provisional"
+}
