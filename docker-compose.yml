@@ -1,0 +1,30 @@
+
+services:
+
+  # --------------------------------
+  # FastAPI Backend
+  # --------------------------------
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: customer-churn-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  # --------------------------------
+  # Streamlit Frontend
+  # --------------------------------
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    container_name: customer-churn-ui
+    ports:
+      - "8501:8501"
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
