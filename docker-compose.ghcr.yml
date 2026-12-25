@@ -1,0 +1,19 @@
+services:
+
+  api:
+    image: ghcr.io/ghayas0772/customer-churn-api:latest
+    container_name: customer-churn-ghcr-api
+    ports:
+      - "8002:8000"
+    restart: unless-stopped
+
+  ui:
+    image: ghcr.io/ghayas0772/customer-churn-ui:latest
+    container_name: customer-churn-ghcr-ui
+    ports:
+      - "8502:8501"
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
