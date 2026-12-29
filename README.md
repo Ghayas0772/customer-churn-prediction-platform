@@ -4,7 +4,7 @@ An end-to-end machine learning and MLOps portfolio project demonstrating custome
 
 **Repository:** [customer-churn-prediction-platform](https://github.com/Ghayas0772/customer-churn-prediction-platform)
 
----
+\---
 
 ## Project Overview
 
@@ -16,35 +16,35 @@ The project demonstrates how a machine learning model can be integrated into a s
 
 ### Key Objectives
 
-- Develop a machine learning model for customer churn prediction.
-- Explore and prepare customer data for machine learning.
-- Build a reusable prediction pipeline.
-- Expose model predictions through a FastAPI application.
-- Provide an interactive interface using Streamlit.
-- Track model experiments using MLflow.
-- Containerize application components using Docker.
-- Automate testing and build workflows with GitHub Actions.
-- Build and publish Docker images to GitHub Container Registry (GHCR).
+* Develop a machine learning model for customer churn prediction.
+* Explore and prepare customer data for machine learning.
+* Build a reusable prediction pipeline.
+* Expose model predictions through a FastAPI application.
+* Provide an interactive interface using Streamlit.
+* Track model experiments using MLflow.
+* Containerize application components using Docker.
+* Automate testing and build workflows with GitHub Actions.
+* Build and publish Docker images to GitHub Container Registry (GHCR).
 
----
+\---
 
 ## Project Features
 
-| Component | Description |
-|---|---|
-| Machine Learning | Customer churn classification using a Logistic Regression pipeline |
-| Data Processing | Data preparation and preprocessing for model development |
-| Model Evaluation | Classification metrics and prediction threshold evaluation |
-| FastAPI | REST API for model inference |
-| Streamlit | Interactive customer churn dashboard and prediction interface |
-| MLflow | Experiment tracking and model-related information |
-| Docker | Containerized application components |
-| Docker Compose | Multi-service application configuration |
-| Automated Testing | API testing using pytest |
-| GitHub Actions | Automated testing and CI/CD workflows |
-| GitHub Container Registry | Publishing API and UI Docker images |
+|Component|Description|
+|-|-|
+|Machine Learning|Customer churn classification using a Logistic Regression pipeline|
+|Data Processing|Data preparation and preprocessing for model development|
+|Model Evaluation|Classification metrics and prediction threshold evaluation|
+|FastAPI|REST API for model inference|
+|Streamlit|Interactive customer churn dashboard and prediction interface|
+|MLflow|Experiment tracking and model-related information|
+|Docker|Containerized application components|
+|Docker Compose|Multi-service application configuration|
+|Automated Testing|API testing using pytest|
+|GitHub Actions|Automated testing and CI/CD workflows|
+|GitHub Container Registry|Publishing API and UI Docker images|
 
----
+\---
 
 ## Machine Learning Model
 
@@ -71,11 +71,11 @@ The pipeline helps keep preprocessing and prediction steps together, reducing th
 
 The recorded project evaluation results include:
 
-| Metric | Result |
-|---|---:|
-| Accuracy | 80.55% |
-| ROC-AUC | 0.8419 |
-| Prediction threshold | 0.30 |
+|Metric|Result|
+|-|-:|
+|Accuracy|80.55%|
+|ROC-AUC|0.8419|
+|Prediction threshold|0.30|
 
 These are project evaluation results, not a guarantee of future prediction performance.
 
@@ -83,7 +83,7 @@ The classification threshold is configurable and affects the balance between ide
 
 **Important:** Model evaluation results depend on the dataset, data split, preprocessing, and evaluation methodology. They should not be interpreted as proof of production performance.
 
----
+\---
 
 ## Application Architecture
 
@@ -93,7 +93,7 @@ The project connects the machine learning model to an API and an interactive use
                  Customer Churn Dataset
                            |
                            v
-                Data Preparation & EDA
+                Data Preparation \& EDA
                            |
                            v
                  Model Training Pipeline
@@ -126,7 +126,7 @@ The project connects the machine learning model to an API and an interactive use
        GitHub Actions
               |
               v
-       Automated Tests & Builds
+       Automated Tests \& Builds
               |
               v
        GitHub Container Registry
@@ -158,29 +158,29 @@ Provide containerization and application service configuration.
 
 Automate testing, image builds, and publishing container images to GitHub Container Registry.
 
----
+\---
 
 ## Technology Stack
 
-| Category | Technologies |
-|---|---|
-| Programming Language | Python |
-| Data Processing | Pandas, NumPy |
-| Machine Learning | Scikit-learn |
-| Model Development | Logistic Regression |
-| Model Evaluation | Classification metrics, ROC-AUC |
-| Backend | FastAPI |
-| Frontend | Streamlit |
-| API Server | Uvicorn |
-| Experiment Tracking | MLflow |
-| Testing | Pytest |
-| Containerization | Docker |
-| Container Orchestration | Docker Compose |
-| CI/CD | GitHub Actions |
-| Container Registry | GitHub Container Registry (GHCR) |
-| Version Control | Git and GitHub |
+|Category|Technologies|
+|-|-|
+|Programming Language|Python|
+|Data Processing|Pandas, NumPy|
+|Machine Learning|Scikit-learn|
+|Model Development|Logistic Regression|
+|Model Evaluation|Classification metrics, ROC-AUC|
+|Backend|FastAPI|
+|Frontend|Streamlit|
+|API Server|Uvicorn|
+|Experiment Tracking|MLflow|
+|Testing|Pytest|
+|Containerization|Docker|
+|Container Orchestration|Docker Compose|
+|CI/CD|GitHub Actions|
+|Container Registry|GitHub Container Registry (GHCR)|
+|Version Control|Git and GitHub|
 
----
+\---
 
 ## FastAPI Backend
 
@@ -190,15 +190,15 @@ Its purpose is to separate the prediction logic from the user interface and make
 
 ### Backend Capabilities
 
-- Accept customer information for prediction.
-- Apply the saved machine learning pipeline.
-- Generate churn predictions.
-- Return prediction results through an API response.
-- Provide interactive API documentation through FastAPI.
+* Accept customer information for prediction.
+* Apply the saved machine learning pipeline.
+* Generate churn predictions.
+* Return prediction results through an API response.
+* Provide interactive API documentation through FastAPI.
 
 FastAPI automatically provides interactive API documentation when the application is running.
 
----
+\---
 
 ## Streamlit User Interface
 
@@ -206,10 +206,10 @@ The Streamlit application provides a user-friendly interface for interacting wit
 
 ### Interface Capabilities
 
-- Customer churn dashboard.
-- Customer prediction interface.
-- Model information display.
-- Interactive application experience.
+* Customer churn dashboard.
+* Customer prediction interface.
+* Model information display.
+* Interactive application experience.
 
 ### Run Streamlit Locally
 
@@ -222,7 +222,7 @@ python -m streamlit run ui/app.py
 On Windows Command Prompt, you can also use:
 
 ```cmd
-python -m streamlit run ui\app.py
+python -m streamlit run ui\\app.py
 ```
 
 The default local Streamlit address is:
@@ -231,7 +231,7 @@ The default local Streamlit address is:
 http://localhost:8501
 ```
 
----
+\---
 
 ## MLflow Experiment Tracking
 
@@ -241,15 +241,15 @@ Experiment tracking is an important part of an MLOps workflow because it helps o
 
 ### MLflow in This Project
 
-- Experiment tracking.
-- Model-related information.
-- Experiment inspection through the MLflow interface.
+* Experiment tracking.
+* Model-related information.
+* Experiment inspection through the MLflow interface.
 
 The project includes MLflow tracking code and a local MLflow tracking database.
 
 Local tracking artifacts and the database are not intended to be committed as source-code files.
 
----
+\---
 
 ## Docker Containerization
 
@@ -259,10 +259,10 @@ Containerization helps provide a consistent application environment across diffe
 
 ### Docker Components
 
-- API Dockerfile.
-- Streamlit UI Dockerfile.
-- Docker Compose configuration.
-- GHCR-based Docker Compose configuration.
+* API Dockerfile.
+* Streamlit UI Dockerfile.
+* Docker Compose configuration.
+* GHCR-based Docker Compose configuration.
 
 ### Build and Run Locally
 
@@ -284,7 +284,7 @@ The project also includes a separate Docker Compose configuration for using publ
 docker-compose.ghcr.yml
 ```
 
----
+\---
 
 ## Automated Testing
 
@@ -304,7 +304,7 @@ The API test suite has included five automated tests in the successful CI workfl
 
 Testing is an important part of the MLOps workflow because changes to application code should be checked before building and publishing updated application images.
 
----
+\---
 
 ## CI/CD with GitHub Actions
 
@@ -312,12 +312,12 @@ GitHub Actions automates important parts of the project delivery workflow.
 
 The project includes workflows for:
 
-- Automated testing.
-- UI checks.
-- API Docker image building.
-- Streamlit UI Docker image building.
-- Publishing container images to GitHub Container Registry.
-- Docker Compose configuration using published images.
+* Automated testing.
+* UI checks.
+* API Docker image building.
+* Streamlit UI Docker image building.
+* Publishing container images to GitHub Container Registry.
+* Docker Compose configuration using published images.
 
 ### CI/CD Workflow
 
@@ -347,10 +347,10 @@ The project includes workflows for:
 
 The project has successfully completed CI/CD workflow runs covering:
 
-- Automated CI checks.
-- API image publishing.
-- API and UI image builds.
-- GHCR-based Docker Compose configuration.
+* Automated CI checks.
+* API image publishing.
+* API and UI image builds.
+* GHCR-based Docker Compose configuration.
 
 The API and UI container images have been published to GitHub Container Registry.
 
@@ -386,61 +386,87 @@ docker pull ghcr.io/ghayas0772/customer-churn-ui:latest
 
 **Deployment status:** CI/CD builds and GHCR publishing have been verified. A live cloud deployment has not yet been established as part of this project.
 
----
+\---
 
 ## Project Screenshots
 
 The following screenshots demonstrate the application, API, Docker environment, experiment tracking, user interface, and CI/CD workflow.
 
-### 1. FastAPI Interactive Documentation
+### 1\. FastAPI Interactive Documentation
 
-![FastAPI interactive API documentation](screenshots/01_api_documentation.png)
+!\[FastAPI interactive API documentation](screenshots/01\_api\_documentation.png)
 
-### 2. Customer Churn Prediction API Response
+### 2\. Customer Churn Prediction API Response
 
-![Customer churn prediction API response](screenshots/02_prediction_response.png)
+!\[Customer churn prediction API response](screenshots/02\_prediction\_response.png)
 
-### 3. Docker Container
+### 3\. Docker Container
 
-![Docker container running the application](screenshots/03_docker_container.png)
+!\[Docker container running the application](screenshots/03\_docker\_container.png)
 
-### 4. Automated API Tests
+### 4\. Automated API Tests
 
-![Automated API tests](screenshots/04_automated_tests.png)
+!\[Automated API tests](screenshots/04\_automated\_tests.png)
 
-### 5. Customer Churn Prediction — Project View
+### 5\. Customer Churn Prediction — Project View
 
-![Customer churn prediction project screenshot](screenshots/05.png)
+!\[Customer churn prediction project screenshot](screenshots/05.png)
 
-### 6. Customer Churn Prediction Results
+### 6\. Customer Churn Prediction Results
 
-![Customer churn prediction results](screenshots/05_customer_churn_prediction.png)
+!\[Customer churn prediction results](screenshots/05\_customer\_churn\_prediction.png)
 
-### 7. MLflow Experiment Tracking
 
-![MLflow experiment tracking](screenshots/06_mlflow_experiment_tracking.png)
 
-### 8. Streamlit Customer Churn Dashboard
+\### 7. MLflow Experiment Tracking
 
-![Streamlit customer churn dashboard](screenshots/07_streamlit_dashboard.png.png)
 
-### 9. Streamlit Prediction Interface
 
-![Streamlit customer churn prediction interface](screenshots/08_streamlit_prediction.png.png)
+!\[MLflow experiment tracking](screenshots/06\_mlflow\_experiment\_tracking.png)
 
-### 10. Streamlit Model Information
 
-![Streamlit model information](screenshots/09_streamlit_model_information.png.png)
 
-### 11. GitHub Actions Workflow History
+\### 8. Streamlit Customer Churn Dashboard
 
-![GitHub Actions workflow history](screenshots/10_github_actions_workflow_history.png)
 
-### 12. GitHub Actions Build and Test Details
 
-![GitHub Actions build and test details](screenshots/11- GitHub Actions Build and Test Details.png)
+!\[Streamlit customer churn dashboard](screenshots/07\_streamlit\_dashboard.png.png)
 
----
+
+
+\### 9. Streamlit Prediction Interface
+
+
+
+!\[Streamlit customer churn prediction interface](screenshots/08\_streamlit\_prediction.png.png)
+
+
+
+\### 10. Streamlit Model Information
+
+
+
+!\[Streamlit model information](screenshots/09\_streamlit\_model\_information.png.png)
+
+
+
+\### 11. GitHub Actions Workflow History
+
+
+
+!\[GitHub Actions workflow history](screenshots/10\_github\_actions\_workflow\_history.png)
+
+
+
+\### 12. GitHub Actions Build and Test Details
+
+
+
+!\[GitHub Actions build and test details](<screenshots/11- GitHub Actions Build and Test Details.png>)
+
+
+
+\---
 
 ## Project Structure
 
@@ -487,7 +513,7 @@ customer-churn-mlops/
 └── README.md
 ```
 
----
+\---
 
 ## Local Development Setup
 
@@ -495,38 +521,38 @@ customer-churn-mlops/
 
 Install the following tools:
 
-- Python 3.12 or a compatible Python version.
-- Git.
-- Docker Desktop.
-- A code editor such as Visual Studio Code.
+* Python 3.12 or a compatible Python version.
+* Git.
+* Docker Desktop.
+* A code editor such as Visual Studio Code.
 
-### 1. Clone the Repository
+### 1\. Clone the Repository
 
 ```bash
 git clone https://github.com/Ghayas0772/customer-churn-prediction-platform.git
 ```
 
-### 2. Navigate to the Project
+### 2\. Navigate to the Project
 
 ```bash
 cd customer-churn-prediction-platform
 ```
 
-### 3. Create a Virtual Environment
+### 3\. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the Virtual Environment
+### 4\. Activate the Virtual Environment
 
 Windows Command Prompt:
 
 ```cmd
-.venv\Scripts\activate
+.venv\\Scripts\\activate
 ```
 
-### 5. Install Dependencies
+### 5\. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
@@ -536,10 +562,10 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 6. Run the Streamlit Interface
+### 6\. Run the Streamlit Interface
 
 ```bash
-python -m streamlit run ui\app.py
+python -m streamlit run ui\\app.py
 ```
 
 Open:
@@ -550,61 +576,61 @@ http://localhost:8501
 
 For API and Docker execution, use the project's corresponding application and Docker configuration.
 
----
+\---
 
 ## MLOps Concepts Demonstrated
 
 This project brings together several important concepts used in practical machine learning application development.
 
-| MLOps Area | Implementation |
-|---|---|
-| Model Development | Scikit-learn classification pipeline |
-| Model Evaluation | Accuracy and ROC-AUC |
-| Reusable Inference | Saved preprocessing and prediction pipeline |
-| Model Serving | FastAPI |
-| User Interface | Streamlit |
-| Experiment Tracking | MLflow |
-| Application Packaging | Docker |
-| Multi-Service Configuration | Docker Compose |
-| Automated Testing | Pytest |
-| Continuous Integration | GitHub Actions |
-| Container Publishing | GitHub Container Registry |
+|MLOps Area|Implementation|
+|-|-|
+|Model Development|Scikit-learn classification pipeline|
+|Model Evaluation|Accuracy and ROC-AUC|
+|Reusable Inference|Saved preprocessing and prediction pipeline|
+|Model Serving|FastAPI|
+|User Interface|Streamlit|
+|Experiment Tracking|MLflow|
+|Application Packaging|Docker|
+|Multi-Service Configuration|Docker Compose|
+|Automated Testing|Pytest|
+|Continuous Integration|GitHub Actions|
+|Container Publishing|GitHub Container Registry|
 
----
+\---
 
 ## Current Project Status
 
 The project has implemented and demonstrated the following capabilities:
 
-- [x] Customer churn classification model.
-- [x] Reusable machine learning pipeline.
-- [x] Model evaluation.
-- [x] FastAPI backend.
-- [x] Streamlit interface.
-- [x] MLflow experiment tracking components.
-- [x] Docker containerization.
-- [x] Docker Compose configuration.
-- [x] Automated API testing.
-- [x] GitHub Actions CI/CD workflows.
-- [x] API Docker image publishing to GHCR.
-- [x] Streamlit UI Docker image publishing to GHCR.
-- [x] GHCR-based Docker Compose configuration.
-- [x] Project screenshots and documentation.
+* \[x] Customer churn classification model.
+* \[x] Reusable machine learning pipeline.
+* \[x] Model evaluation.
+* \[x] FastAPI backend.
+* \[x] Streamlit interface.
+* \[x] MLflow experiment tracking components.
+* \[x] Docker containerization.
+* \[x] Docker Compose configuration.
+* \[x] Automated API testing.
+* \[x] GitHub Actions CI/CD workflows.
+* \[x] API Docker image publishing to GHCR.
+* \[x] Streamlit UI Docker image publishing to GHCR.
+* \[x] GHCR-based Docker Compose configuration.
+* \[x] Project screenshots and documentation.
 
 ### Future Enhancements
 
 Potential next steps include:
 
-- Cloud deployment of the containerized application.
-- Production-oriented model monitoring.
-- Automated model retraining.
-- Model performance and data drift monitoring.
-- Enhanced model lifecycle management.
-- Further improvements to deployment automation.
+* Cloud deployment of the containerized application.
+* Production-oriented model monitoring.
+* Automated model retraining.
+* Model performance and data drift monitoring.
+* Enhanced model lifecycle management.
+* Further improvements to deployment automation.
 
 These are future enhancements and should not be confused with features already deployed.
 
----
+\---
 
 ## Learning and Portfolio Purpose
 
@@ -614,7 +640,7 @@ It demonstrates the progression from developing a machine learning model to inte
 
 The goal is to understand and demonstrate the complete machine learning application lifecycle, including the engineering practices needed to organize, test, package, and deliver machine learning applications.
 
----
+\---
 
 ## Author
 
@@ -626,6 +652,7 @@ GitHub: [Ghayas0772](https://github.com/Ghayas0772)
 
 Project Repository: [Customer Churn Prediction Platform](https://github.com/Ghayas0772/customer-churn-prediction-platform)
 
----
+\---
 
 *This is an evolving portfolio project. Features and implementation details may be extended as development continues.*
+
