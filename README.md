@@ -624,11 +624,11 @@ These are future enhancements and should not be confused with features already d
 
 ## Learning and Portfolio Purpose
 
-This project is part of an ongoing practical learning journey in machine learning engineering and MLOps.
+This is an end-to-end machine learning engineering and MLOps project that I built 100% independently from start to finish.
 
-It demonstrates the progression from developing a machine learning model to integrating it into an application with an API, user interface, experiment tracking, containerization, testing, and automated image publishing.
+It demonstrates the progression from developing a machine learning model to integrating it into a production-ready application with an API, user interface, experiment tracking, containerization, testing, and automated image publishing.
 
-The goal is to understand and demonstrate the complete machine learning application lifecycle, including the engineering practices needed to organize, test, package, and deliver machine learning applications.
+The goal is to apply and showcase the complete machine learning application lifecycle, including the engineering practices required to organize, test, package, and deploy ML applications.
 
 ---
 
